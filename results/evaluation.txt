@@ -1,0 +1,42 @@
+FACE RECOGNITION IDENTIFICATION SYSTEM
+======================================
+
+Dataset
+-------
+Number of enrolled people: 9
+Enrollment images per person: 12
+Known test images per person: 3
+
+Known-Person Evaluation
+-----------------------
+Total known test images: 27
+Correctly identified: 27
+Incorrectly identified: 0
+Identification accuracy: 100%
+
+Genuine Similarity Scores
+-------------------------
+Lowest genuine similarity: 0.6293
+Highest genuine similarity: 0.9542
+
+Impostor Evaluation
+-------------------
+Number of impostor comparisons: 216
+Lowest impostor similarity: -0.0484
+Highest impostor similarity: 0.2103
+Average impostor similarity: 0.0601
+
+Recognition Threshold
+---------------------
+Cosine similarity threshold: 0.50
+
+Decision Rule
+-------------
+Similarity >= 0.50  -> Identified
+Similarity < 0.50   -> Unknown
+
+Conclusion
+----------
+The validation results show a clear separation between genuine
+and impostor similarity scores for the current dataset.
+The selected threshold of 0.50 is based on this validation data.
